@@ -1,0 +1,19 @@
+# Build artifacts & Xcode local files
+build/
+DerivedData/
+*.ipa
+*.xcarchive
+*.dSYM.zip
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# macOS / Windows clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+__pycache__/
+*.pyc

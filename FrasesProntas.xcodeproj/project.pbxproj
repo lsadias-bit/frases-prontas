@@ -1,0 +1,526 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9BB0EF1419C6F894EECB7DA6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 37E8192666B578AA132D822D /* Assets.xcassets */; };
+		52F36F181DD89C7A37952AED /* FrasesProntasTeclado.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BA9890729A83C4BF15B6CD49 /* FrasesProntasTeclado.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		16FDD259CE6AB2555F7269DB /* FrasesProntasApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 118D5F2C3D978DE46DE6CADC /* FrasesProntasApp.swift */; };
+		661476946F1DBAC769E6C50F /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE00B4F8AAE4E77A5B518F3D /* AppTheme.swift */; };
+		C5AD951D3FE41A1CCB7B3448 /* AddPhraseSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BBFCC4E98E2946E5859B406 /* AddPhraseSheet.swift */; };
+		D72CF7D26200727E6CE8642B /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11F11F5DFFD179F5540695A2 /* HomeView.swift */; };
+		8A754267B583D439C34CC1AC /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A802E5477A31589304439DBF /* MainTabView.swift */; };
+		CCCB0B3F48DBE532E9BA3763 /* PhrasesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAFA3C1E49EA3C707DA5A8C7 /* PhrasesView.swift */; };
+		C78BE3BEB1E24EDB96BE682B /* ProgressDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5F060F8A5327D6A47CC1451 /* ProgressDashboardView.swift */; };
+		0EEFEB18B0985A1E40881E69 /* RescueModeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DAD5E620D4698BA27701FDA /* RescueModeView.swift */; };
+		E9B57BC63923AD618DF839DC /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 334724E4270F7E64C37F6AF7 /* SettingsView.swift */; };
+		BB2BA18C9ED415A3810807A4 /* TrainingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99E453CD72123F3297273590 /* TrainingView.swift */; };
+		E4C2591F13ABAF88149B2178 /* TranslationDownloadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF796E83B15C2778B2C83FB6 /* TranslationDownloadView.swift */; };
+		2485C9030A07535B41848EF2 /* PhraseSeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72B40F2675DC465A087C87C9 /* PhraseSeed.swift */; };
+		A3FC306AA06F47F21BFAA3AA /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B812DED916B1810A4DB6F8D /* NotificationService.swift */; };
+		683AA35D483918B24051A37F /* SpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFA6BE3E81CBF9ED187CCF11 /* SpeechService.swift */; };
+		8D675D1BEC12DFFD4C44D761 /* TranslationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4E29E515F29BC79ED34C4CD /* TranslationService.swift */; };
+		B5A9D756DCD46FA059E5500E /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D9E6C1E095210A398B529E9 /* AppConfig.swift */; };
+		DB4DB680C4232B3E7750055F /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = E494EABC6535AEB440F9934C /* Models.swift */; };
+		E6FABCC2A61987B2E1384C9D /* PhraseMatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECB66745B9597BD673C7669A /* PhraseMatcher.swift */; };
+		582C58C9124435A72ADB0925 /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C43F03BA951453A9BDE1BCE0 /* SharedStore.swift */; };
+		5599572D53017C4300321942 /* PhraseSeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72B40F2675DC465A087C87C9 /* PhraseSeed.swift */; };
+		002F6D688A5483C092C2FFD0 /* AccentPopupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B777901F724BB60B920483D9 /* AccentPopupView.swift */; };
+		7313670CF07CAE0CC0D683DF /* KeyButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44DD81506D3F9963D7866418 /* KeyButton.swift */; };
+		3BE4B35C25D7FDCBF15B7FF7 /* KeyboardTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BEFCE7467507868595AA119 /* KeyboardTheme.swift */; };
+		0A148390AE30DF88D93E7951 /* KeyboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1263DE7622DDFFEFB95069DE /* KeyboardViewController.swift */; };
+		644F9075E20F1CEFC48F7820 /* TranslationBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5C1512F4BEADD73D2079102 /* TranslationBarView.swift */; };
+		34CE9BA74BE691D1851B64E9 /* SpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFA6BE3E81CBF9ED187CCF11 /* SpeechService.swift */; };
+		B6F135D3850C93E5F6CC39E0 /* TranslationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4E29E515F29BC79ED34C4CD /* TranslationService.swift */; };
+		31CB661729E11EA49697D097 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D9E6C1E095210A398B529E9 /* AppConfig.swift */; };
+		5C5B07C205A12569D72FE435 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = E494EABC6535AEB440F9934C /* Models.swift */; };
+		DE1732103BF7342087D940DA /* PhraseMatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECB66745B9597BD673C7669A /* PhraseMatcher.swift */; };
+		AE0126A9AA377217CCE79ED7 /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C43F03BA951453A9BDE1BCE0 /* SharedStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		45875F90D830CABB5DA4B5EC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C0799B99F2296F7488D0E375 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 83E6A1CABC1F41D657A7E174;
+			remoteInfo = FrasesProntasTeclado;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C292EE2FAA5BEEBA197C5CBA /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				52F36F181DD89C7A37952AED /* FrasesProntasTeclado.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		6748DCF886A26160EF8C2A76 /* FrasesProntas.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FrasesProntas.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BA9890729A83C4BF15B6CD49 /* FrasesProntasTeclado.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FrasesProntasTeclado.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		37E8192666B578AA132D822D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = App/Assets.xcassets; sourceTree = "<group>"; };
+		118D5F2C3D978DE46DE6CADC /* FrasesProntasApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/FrasesProntasApp.swift"; sourceTree = "<group>"; };
+		EE00B4F8AAE4E77A5B518F3D /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/Theme/AppTheme.swift"; sourceTree = "<group>"; };
+		7BBFCC4E98E2946E5859B406 /* AddPhraseSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/Views/AddPhraseSheet.swift"; sourceTree = "<group>"; };
+		11F11F5DFFD179F5540695A2 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/Views/HomeView.swift"; sourceTree = "<group>"; };
+		A802E5477A31589304439DBF /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/Views/MainTabView.swift"; sourceTree = "<group>"; };
+		CAFA3C1E49EA3C707DA5A8C7 /* PhrasesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/Views/PhrasesView.swift"; sourceTree = "<group>"; };
+		F5F060F8A5327D6A47CC1451 /* ProgressDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/Views/ProgressDashboardView.swift"; sourceTree = "<group>"; };
+		7DAD5E620D4698BA27701FDA /* RescueModeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/Views/RescueModeView.swift"; sourceTree = "<group>"; };
+		334724E4270F7E64C37F6AF7 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/Views/SettingsView.swift"; sourceTree = "<group>"; };
+		99E453CD72123F3297273590 /* TrainingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/Views/TrainingView.swift"; sourceTree = "<group>"; };
+		AF796E83B15C2778B2C83FB6 /* TranslationDownloadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "App/Views/TranslationDownloadView.swift"; sourceTree = "<group>"; };
+		72B40F2675DC465A087C87C9 /* PhraseSeed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Data/PhraseSeed.swift"; sourceTree = "<group>"; };
+		B777901F724BB60B920483D9 /* AccentPopupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "KeyboardExtension/AccentPopupView.swift"; sourceTree = "<group>"; };
+		44DD81506D3F9963D7866418 /* KeyButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "KeyboardExtension/KeyButton.swift"; sourceTree = "<group>"; };
+		3BEFCE7467507868595AA119 /* KeyboardTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "KeyboardExtension/KeyboardTheme.swift"; sourceTree = "<group>"; };
+		1263DE7622DDFFEFB95069DE /* KeyboardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "KeyboardExtension/KeyboardViewController.swift"; sourceTree = "<group>"; };
+		E5C1512F4BEADD73D2079102 /* TranslationBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "KeyboardExtension/TranslationBarView.swift"; sourceTree = "<group>"; };
+		6B812DED916B1810A4DB6F8D /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/NotificationService.swift"; sourceTree = "<group>"; };
+		DFA6BE3E81CBF9ED187CCF11 /* SpeechService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/SpeechService.swift"; sourceTree = "<group>"; };
+		A4E29E515F29BC79ED34C4CD /* TranslationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/TranslationService.swift"; sourceTree = "<group>"; };
+		7D9E6C1E095210A398B529E9 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Shared/AppConfig.swift"; sourceTree = "<group>"; };
+		E494EABC6535AEB440F9934C /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Shared/Models.swift"; sourceTree = "<group>"; };
+		ECB66745B9597BD673C7669A /* PhraseMatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Shared/PhraseMatcher.swift"; sourceTree = "<group>"; };
+		C43F03BA951453A9BDE1BCE0 /* SharedStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Shared/SharedStore.swift"; sourceTree = "<group>"; };
+		24D6448BA3EBF83B27A00D93 /* App-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Config/App-Info.plist"; sourceTree = "<group>"; };
+		A33DBA4D0625DFC5B5F27F91 /* App.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Config/App.entitlements"; sourceTree = "<group>"; };
+		92FE837DCE5A7A4953264A4E /* Keyboard-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Config/Keyboard-Info.plist"; sourceTree = "<group>"; };
+		51861F0334667B84769F50E9 /* Keyboard.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Config/Keyboard.entitlements"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CB2CA4FA8FB3B33E91AFEABE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		697E0AE68EE30E173999DC7B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		88BF20E6608EDD811E8F5EF5 = {
+			isa = PBXGroup;
+			children = (
+				AE5F91C3CA4854362575C39B /* App */,
+				FC4A0FA3A17B6B70FD2BCD56 /* KeyboardExtension */,
+				49339E57A56F33C9C3FDB6FF /* Shared */,
+				2F293482BB5A3D5F4328DAF6 /* Data */,
+				DBD9BEADD5C33CB01519B493 /* Services */,
+				D8E03CCCB234CD8972039C98 /* Config */,
+				973686F36EE49580AD552646 /* Frameworks */,
+				CEF7FF4A9BB7467B34666362 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AE5F91C3CA4854362575C39B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				118D5F2C3D978DE46DE6CADC /* FrasesProntasApp.swift */,
+				EE00B4F8AAE4E77A5B518F3D /* AppTheme.swift */,
+				7BBFCC4E98E2946E5859B406 /* AddPhraseSheet.swift */,
+				11F11F5DFFD179F5540695A2 /* HomeView.swift */,
+				A802E5477A31589304439DBF /* MainTabView.swift */,
+				CAFA3C1E49EA3C707DA5A8C7 /* PhrasesView.swift */,
+				F5F060F8A5327D6A47CC1451 /* ProgressDashboardView.swift */,
+				7DAD5E620D4698BA27701FDA /* RescueModeView.swift */,
+				334724E4270F7E64C37F6AF7 /* SettingsView.swift */,
+				99E453CD72123F3297273590 /* TrainingView.swift */,
+				AF796E83B15C2778B2C83FB6 /* TranslationDownloadView.swift */,
+				37E8192666B578AA132D822D /* Assets.xcassets */,
+			);
+			name = App;
+			sourceTree = "<group>";
+		};
+		FC4A0FA3A17B6B70FD2BCD56 /* KeyboardExtension */ = {
+			isa = PBXGroup;
+			children = (
+				B777901F724BB60B920483D9 /* AccentPopupView.swift */,
+				44DD81506D3F9963D7866418 /* KeyButton.swift */,
+				3BEFCE7467507868595AA119 /* KeyboardTheme.swift */,
+				1263DE7622DDFFEFB95069DE /* KeyboardViewController.swift */,
+				E5C1512F4BEADD73D2079102 /* TranslationBarView.swift */,
+			);
+			name = KeyboardExtension;
+			sourceTree = "<group>";
+		};
+		49339E57A56F33C9C3FDB6FF /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				7D9E6C1E095210A398B529E9 /* AppConfig.swift */,
+				E494EABC6535AEB440F9934C /* Models.swift */,
+				ECB66745B9597BD673C7669A /* PhraseMatcher.swift */,
+				C43F03BA951453A9BDE1BCE0 /* SharedStore.swift */,
+			);
+			name = Shared;
+			sourceTree = "<group>";
+		};
+		2F293482BB5A3D5F4328DAF6 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				72B40F2675DC465A087C87C9 /* PhraseSeed.swift */,
+			);
+			name = Data;
+			sourceTree = "<group>";
+		};
+		DBD9BEADD5C33CB01519B493 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				6B812DED916B1810A4DB6F8D /* NotificationService.swift */,
+				DFA6BE3E81CBF9ED187CCF11 /* SpeechService.swift */,
+				A4E29E515F29BC79ED34C4CD /* TranslationService.swift */,
+			);
+			name = Services;
+			sourceTree = "<group>";
+		};
+		D8E03CCCB234CD8972039C98 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				24D6448BA3EBF83B27A00D93 /* App-Info.plist */,
+				A33DBA4D0625DFC5B5F27F91 /* App.entitlements */,
+				92FE837DCE5A7A4953264A4E /* Keyboard-Info.plist */,
+				51861F0334667B84769F50E9 /* Keyboard.entitlements */,
+			);
+			name = Config;
+			sourceTree = "<group>";
+		};
+		973686F36EE49580AD552646 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		CEF7FF4A9BB7467B34666362 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6748DCF886A26160EF8C2A76 /* FrasesProntas.app */,
+				BA9890729A83C4BF15B6CD49 /* FrasesProntasTeclado.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		82FE3495630E5E3344AA86AF /* FrasesProntas */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4ADB2D887ACA0E64AC2CBC35 /* Build configuration list for PBXNativeTarget "FrasesProntas" */;
+			buildPhases = (
+				F8F94A5DE353A9E527D585FC /* Sources */,
+				CB2CA4FA8FB3B33E91AFEABE /* Frameworks */,
+				9B8F330755EA011B9AF21C1C /* Resources */,
+				C292EE2FAA5BEEBA197C5CBA /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				38627E8AF9F844F2531B63CD /* PBXTargetDependency */,
+			);
+			name = FrasesProntas;
+			productName = FrasesProntas;
+			productReference = 6748DCF886A26160EF8C2A76 /* FrasesProntas.app */;
+			productType = "com.apple.product-type.application";
+		};
+		83E6A1CABC1F41D657A7E174 /* FrasesProntasTeclado */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7C95361451B03F3BC19AA5C /* Build configuration list for PBXNativeTarget "FrasesProntasTeclado" */;
+			buildPhases = (
+				A9C30594CB0461B312CB6D6C /* Sources */,
+				697E0AE68EE30E173999DC7B /* Frameworks */,
+				FA861CC9E3B97B416C338FBE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FrasesProntasTeclado;
+			productName = FrasesProntasTeclado;
+			productReference = BA9890729A83C4BF15B6CD49 /* FrasesProntasTeclado.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C0799B99F2296F7488D0E375 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					82FE3495630E5E3344AA86AF = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					83E6A1CABC1F41D657A7E174 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 24B8E6CFE9636F619BF00BC9 /* Build configuration list for PBXProject "FrasesProntas" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "pt-BR";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"pt-BR",
+				en,
+				Base,
+			);
+			mainGroup = 88BF20E6608EDD811E8F5EF5;
+			productRefGroup = CEF7FF4A9BB7467B34666362 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				82FE3495630E5E3344AA86AF /* FrasesProntas */,
+				83E6A1CABC1F41D657A7E174 /* FrasesProntasTeclado */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9B8F330755EA011B9AF21C1C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9BB0EF1419C6F894EECB7DA6 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA861CC9E3B97B416C338FBE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F8F94A5DE353A9E527D585FC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				16FDD259CE6AB2555F7269DB /* FrasesProntasApp.swift in Sources */,
+				661476946F1DBAC769E6C50F /* AppTheme.swift in Sources */,
+				C5AD951D3FE41A1CCB7B3448 /* AddPhraseSheet.swift in Sources */,
+				D72CF7D26200727E6CE8642B /* HomeView.swift in Sources */,
+				8A754267B583D439C34CC1AC /* MainTabView.swift in Sources */,
+				CCCB0B3F48DBE532E9BA3763 /* PhrasesView.swift in Sources */,
+				C78BE3BEB1E24EDB96BE682B /* ProgressDashboardView.swift in Sources */,
+				0EEFEB18B0985A1E40881E69 /* RescueModeView.swift in Sources */,
+				E9B57BC63923AD618DF839DC /* SettingsView.swift in Sources */,
+				BB2BA18C9ED415A3810807A4 /* TrainingView.swift in Sources */,
+				E4C2591F13ABAF88149B2178 /* TranslationDownloadView.swift in Sources */,
+				2485C9030A07535B41848EF2 /* PhraseSeed.swift in Sources */,
+				A3FC306AA06F47F21BFAA3AA /* NotificationService.swift in Sources */,
+				683AA35D483918B24051A37F /* SpeechService.swift in Sources */,
+				8D675D1BEC12DFFD4C44D761 /* TranslationService.swift in Sources */,
+				B5A9D756DCD46FA059E5500E /* AppConfig.swift in Sources */,
+				DB4DB680C4232B3E7750055F /* Models.swift in Sources */,
+				E6FABCC2A61987B2E1384C9D /* PhraseMatcher.swift in Sources */,
+				582C58C9124435A72ADB0925 /* SharedStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A9C30594CB0461B312CB6D6C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5599572D53017C4300321942 /* PhraseSeed.swift in Sources */,
+				002F6D688A5483C092C2FFD0 /* AccentPopupView.swift in Sources */,
+				7313670CF07CAE0CC0D683DF /* KeyButton.swift in Sources */,
+				3BE4B35C25D7FDCBF15B7FF7 /* KeyboardTheme.swift in Sources */,
+				0A148390AE30DF88D93E7951 /* KeyboardViewController.swift in Sources */,
+				644F9075E20F1CEFC48F7820 /* TranslationBarView.swift in Sources */,
+				34CE9BA74BE691D1851B64E9 /* SpeechService.swift in Sources */,
+				B6F135D3850C93E5F6CC39E0 /* TranslationService.swift in Sources */,
+				31CB661729E11EA49697D097 /* AppConfig.swift in Sources */,
+				5C5B07C205A12569D72FE435 /* Models.swift in Sources */,
+				DE1732103BF7342087D940DA /* PhraseMatcher.swift in Sources */,
+				AE0126A9AA377217CCE79ED7 /* SharedStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		38627E8AF9F844F2531B63CD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 83E6A1CABC1F41D657A7E174 /* FrasesProntasTeclado */;
+			targetProxy = 45875F90D830CABB5DA4B5EC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2DE7FBE40C41E1D7FBDC164C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_BITCODE = NO;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		950278C67E5E46A8FA3B29F1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_BITCODE = NO;
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3B59CE8E4F076D5EC92EC3E2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lucas.frasesprontas;
+				PRODUCT_NAME = FrasesProntas;
+			};
+			name = Debug;
+		};
+		E524250F6F24DDE393CDA0B1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lucas.frasesprontas;
+				PRODUCT_NAME = FrasesProntas;
+			};
+			name = Release;
+		};
+		9147A97A3A7C69D510494C39 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/Keyboard.entitlements;
+				INFOPLIST_FILE = "Config/Keyboard-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lucas.frasesprontas.teclado;
+				PRODUCT_NAME = FrasesProntasTeclado;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		BD610EEBA170645BBDD26A65 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/Keyboard.entitlements;
+				INFOPLIST_FILE = "Config/Keyboard-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lucas.frasesprontas.teclado;
+				PRODUCT_NAME = FrasesProntasTeclado;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		24B8E6CFE9636F619BF00BC9 /* Build configuration list for PBXProject "FrasesProntas" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2DE7FBE40C41E1D7FBDC164C /* Debug */,
+				950278C67E5E46A8FA3B29F1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4ADB2D887ACA0E64AC2CBC35 /* Build configuration list for PBXNativeTarget "FrasesProntas" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3B59CE8E4F076D5EC92EC3E2 /* Debug */,
+				E524250F6F24DDE393CDA0B1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A7C95361451B03F3BC19AA5C /* Build configuration list for PBXNativeTarget "FrasesProntasTeclado" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9147A97A3A7C69D510494C39 /* Debug */,
+				BD610EEBA170645BBDD26A65 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C0799B99F2296F7488D0E375 /* Project object */;
+}

@@ -1,0 +1,130 @@
+name: Build iOS Unsigned IPA
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+env:
+  PROJECT_NAME: FrasesProntas
+  SCHEME: FrasesProntas
+  APP_NAME: FrasesProntas.app
+  EXTENSION_NAME: FrasesProntasTeclado.appex
+  IPA_NAME: FrasesProntas-unsigned.ipa
+
+jobs:
+  build-ios:
+    name: Compilar Frases Prontas (.ipa sem assinatura)
+    runs-on: macos-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Baixar código do repositório
+        uses: actions/checkout@v4
+
+      - name: Selecionar versão estável mais recente do Xcode
+        run: |
+          set -euo pipefail
+          echo "Xcodes disponíveis neste runner:"
+          ls -d /Applications/Xcode*.app || true
+
+          BEST_XCODE=$(ls -d /Applications/Xcode*.app 2>/dev/null | grep -viE 'beta|rc' | sort -V | tail -n 1 || true)
+          if [ -z "$BEST_XCODE" ]; then
+            BEST_XCODE=$(ls -d /Applications/Xcode*.app 2>/dev/null | sort -V | tail -n 1 || true)
+          fi
+
+          if [ -n "$BEST_XCODE" ]; then
+            echo "Selecionando: $BEST_XCODE"
+            sudo xcode-select -s "$BEST_XCODE/Contents/Developer"
+          else
+            echo "Usando Xcode padrão já ativo."
+          fi
+
+          xcodebuild -version
+          xcodebuild -showsdks | grep -i iphone || true
+
+      - name: Regenerar projeto Xcode com XcodeGen (fallback para .xcodeproj incluso)
+        run: |
+          set -euo pipefail
+          if [ -f "project.yml" ]; then
+            if ! command -v xcodegen >/dev/null 2>&1; then
+              echo "Instalando xcodegen via Homebrew..."
+              brew install xcodegen || echo "Aviso: falha ao instalar xcodegen, usando .xcodeproj já commitado."
+            fi
+            if command -v xcodegen >/dev/null 2>&1; then
+              echo "Gerando ${PROJECT_NAME}.xcodeproj a partir de project.yml..."
+              xcodegen generate
+            fi
+          fi
+
+          if [ ! -d "${PROJECT_NAME}.xcodeproj" ]; then
+            echo "ERRO: ${PROJECT_NAME}.xcodeproj não encontrado!"
+            exit 1
+          fi
+
+          echo "Schemes disponíveis:"
+          xcodebuild -list -project "${PROJECT_NAME}.xcodeproj"
+
+      - name: Compilar app + extensão de teclado SEM assinatura
+        run: |
+          set -euo pipefail
+          rm -rf build
+          mkdir -p build/DerivedData
+
+          xcodebuild build \
+            -project "${PROJECT_NAME}.xcodeproj" \
+            -scheme "${SCHEME}" \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination "generic/platform=iOS" \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_IDENTITY="" \
+            CODE_SIGN_ENTITLEMENTS="" \
+            DEVELOPMENT_TEAM="" \
+            ENABLE_DEBUG_DYLIB=NO \
+            ONLY_ACTIVE_ARCH=NO
+
+      - name: Verificar estrutura do .app e extensão embutida
+        run: |
+          set -euo pipefail
+          APP_PATH=$(find build/DerivedData/Build/Products -maxdepth 4 -type d -name "${APP_NAME}" | head -n 1 || true)
+          if [ -z "$APP_PATH" ] || [ ! -d "$APP_PATH" ]; then
+            echo "ERRO: ${APP_NAME} não encontrado em build/DerivedData/Build/Products"
+            find build/DerivedData/Build/Products -maxdepth 4 || true
+            exit 1
+          fi
+
+          echo "App encontrado em: $APP_PATH"
+          echo "Conteúdo de PlugIns/:"
+          ls -la "$APP_PATH/PlugIns" || {
+            echo "ERRO: pasta PlugIns ausente — a extensão de teclado não foi embutida!"
+            exit 1
+          }
+
+          if [ ! -d "$APP_PATH/PlugIns/${EXTENSION_NAME}" ]; then
+            echo "ERRO: ${EXTENSION_NAME} não encontrado dentro de $APP_PATH/PlugIns/"
+            exit 1
+          fi
+
+          echo "APP_PATH=$APP_PATH" >> "$GITHUB_ENV"
+
+      - name: Empacotar em ${IPA_NAME}
+        run: |
+          set -euo pipefail
+          rm -rf build/Payload "build/${IPA_NAME}"
+          mkdir -p build/Payload
+          cp -R "$APP_PATH" build/Payload/
+          cd build
+          zip -qry "${IPA_NAME}" Payload
+          ls -lh "${IPA_NAME}"
+
+      - name: Publicar artifact para download no Windows
+        uses: actions/upload-artifact@v4
+        with:
+          name: FrasesProntas-unsigned-ipa
+          path: build/FrasesProntas-unsigned.ipa
+          if-no-files-found: error
+          retention-days: 30
