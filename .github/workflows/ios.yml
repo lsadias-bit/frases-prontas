@@ -5,6 +5,18 @@ on:
     branches:
       - main
   workflow_dispatch:
+    inputs:
+      runner:
+        description: "Runner macOS (use macos-26-intel se arm64 estiver sem capacidade)"
+        required: false
+        default: "macos-26-intel"
+        type: choice
+        options:
+          - macos-26-intel
+          - macos-15-intel
+          - macos-latest
+          - macos-26
+          - macos-15
 
 env:
   PROJECT_NAME: FrasesProntas
@@ -16,7 +28,7 @@ env:
 jobs:
   build-ios:
     name: Compilar Frases Prontas (.ipa sem assinatura)
-    runs-on: macos-latest
+    runs-on: ${{ inputs.runner || 'macos-26-intel' }}
     timeout-minutes: 25
 
     steps:
@@ -44,18 +56,14 @@ jobs:
           xcodebuild -version
           xcodebuild -showsdks | grep -i iphone || true
 
-      - name: Regenerar projeto Xcode com XcodeGen (fallback para .xcodeproj incluso)
+      - name: Verificar projeto Xcode (usa XcodeGen somente se já instalado)
         run: |
           set -euo pipefail
-          if [ -f "project.yml" ]; then
-            if ! command -v xcodegen >/dev/null 2>&1; then
-              echo "Instalando xcodegen via Homebrew..."
-              brew install xcodegen || echo "Aviso: falha ao instalar xcodegen, usando .xcodeproj já commitado."
-            fi
-            if command -v xcodegen >/dev/null 2>&1; then
-              echo "Gerando ${PROJECT_NAME}.xcodeproj a partir de project.yml..."
-              xcodegen generate
-            fi
+          if [ -f "project.yml" ] && command -v xcodegen >/dev/null 2>&1; then
+            echo "xcodegen já instalado; regenerando ${PROJECT_NAME}.xcodeproj a partir de project.yml..."
+            xcodegen generate
+          else
+            echo "Usando ${PROJECT_NAME}.xcodeproj já commitado (evita demora do Homebrew)."
           fi
 
           if [ ! -d "${PROJECT_NAME}.xcodeproj" ]; then
